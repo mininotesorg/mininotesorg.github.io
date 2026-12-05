@@ -45,7 +45,7 @@
   <div class="wrap">
     <h1>Mininotes guide</h1>
     <p class="lead">Everything Mininotes can do, on the phone and on the PC, in plain words and drawings. At the end: what happens under the hood, and every hidden gesture in one table.</p>
-    <p class="note">Written for Mininotes 0.4.057. The words in <b>bold</b> are the app's own labels, as you see them on the screen in English.</p>
+    <p class="note">Written for Mininotes 0.4.069. The words in <b>bold</b> are the app's own labels, as you see them on the screen in English.</p>
     <div class="legend">
       <p><span class="dev">Phone</span><span class="dev">PC</span> how to reach it on each</p>
       <p><span class="hid">Hidden</span> nothing on the screen shows it: now you know</p>
@@ -122,8 +122,11 @@
       <li><b>Write anywhere below the last line.</b> <span class="hid">Hidden</span> About a screen of empty ruled paper waits below the last line. Tap or click any empty line and the cursor goes there. Nothing is written until you type.</li>
       <li><b>The keyboard</b> (phone) comes only when you tap or double tap. Holding a word selects it without bringing up the keyboard. <span class="hid">Hidden</span></li>
       <li><b>Zoom the whole screen</b> (phone) with two fingers, from 1× to 4×, and move around with two fingers. <span class="hid">Hidden</span></li>
-      <li><b>Text size of a note:</b> the <b>A−</b> and <b>A+</b> ladder at the top of the note's menu.</li>
-      <li><b>Writing lines</b> on or off: a switch in the note's menu, for this device only.</li>
+      <li><b>Text size:</b> the <b>A−</b> and <b>A+</b> ladder at the top of the note's menu. It is the open tab's own; a new tab takes the look of the tab it was made from.</li>
+      <li><b>Writing lines</b> on or off: a switch in the note's menu, for the open tab, on this device only.</li>
+      <li><b>Line numbers:</b> a switch in the note's menu. Each line with words is numbered in the margin; the numbers are drawn, never written in the note.</li>
+      <li><b>Lists continue by themselves.</b> Press Enter after a line that begins with "1. " and the next begins with "2. "; after "- " the next begins the same way. Enter on an empty item ends the list. <span class="hid">Hidden</span></li>
+      <li><b>Insert the date and time</b>, in the note's menu, writes them where the cursor is.</li>
       <li><b>Limits:</b> 24,000 characters per tab and 100,000 per note. A warning line shows from nine tenths. What cannot fit, or what was deleted elsewhere while you wrote, becomes a note such as "Plan (continued)" or "Plan (copy)", so nothing is lost.</li>
       <li><b>Pasted text</b> keeps its paragraphs.</li>
     </ul>
@@ -132,6 +135,20 @@
         alt="A Groceries note with three lines written; a finger taps an empty line far below them and the cursor appears there.">
       <figcaption>Tap any empty line below the last one: the cursor goes there.</figcaption>
     </figure>
+
+    <h3 id="boxes-pictures">Boxes, and pictures in the text</h3>
+    <p>A tap or a click on empty paper always puts the cursor in the page's own writing. A <b>box</b> is words placed anywhere on the paper, made only when you ask for one.</p>
+    <div class="how">
+      <p class="on"><span class="dev">Phone</span> Hold empty paper, beside a line or under the writing: <b>Paste</b> (when something is copied), <b>Write in a box</b>, <b>Paste in a box</b>. <span class="hid">Hidden</span></p>
+      <p class="on"><span class="dev">PC</span> Right-click empty paper for the same. <span class="hid">Hidden</span></p>
+    </div>
+    <ul>
+      <li><b>Move a box</b> by the dots on its left. Enter ends it; a box left empty is gone.</li>
+      <li><b>A picture in the text:</b> paste it and it comes where the cursor is, on a line of its own. It is kept with the note's files and travels with the note.</li>
+      <li><b>A picture's menu</b> (a tap or a hold on the phone, a click or a right-click on the PC): <b>Open</b>, <b>Copy</b>, <b>Smaller</b>, <b>Larger</b>, <b>Remove from the text</b> (the file stays among the note's files).</li>
+      <li><b>Move a picture anywhere on the page.</b> On the phone choose <b>Drag to move</b> in its menu, then carry it; or hold it, then move. On the PC a picture in a box is dragged with the mouse. At the paper's edge the words run beside it; in the middle of the page, the phone parts the words either side of it. <span class="hid">Hidden</span></li>
+      <li><b>Paste in a box</b> with a picture copied puts the picture in a box on that line, a third of the page wide, with the words beside it.</li>
+    </ul>
 
     <h3 id="title-and-tabs">The title and the tabs</h3>
     <div class="how">
@@ -173,7 +190,7 @@
 
     <h3 id="from-other-apps">From other apps, pictures and voice</h3>
     <div class="how">
-      <p class="on"><span class="dev">Phone</span> In any app's share sheet choose <b>Add to Mininotes</b>: <b>New note with it</b>, <b>Temp</b>, <b>Into a folder or a note</b>, or <b>Send to someone</b>. Paste a picture with the keyboard's picture button or <b>Paste</b> (Android 12 or newer). Voice typing works while <b>Keyboard learns from my notes</b> is on in Settings (it is on by default); off means incognito, with no voice typing.</p>
+      <p class="on"><span class="dev">Phone</span> In any app's share sheet choose <b>Add to Mininotes</b>: <b>New note with it</b>, <b>Temp</b>, <b>Into a folder or a note</b>, or <b>Send to someone</b>. Into a note with several tabs, Mininotes asks <b>Which tab?</b> Paste a picture with the keyboard's picture button or <b>Paste</b> (Android 12 or newer). Voice typing works while <b>Keyboard learns from my notes</b> is on in Settings (it is on by default); off means incognito, with no voice typing.</p>
       <p class="on"><span class="dev">PC</span> <kbd>Ctrl</kbd>+<kbd>V</kbd> pastes a picture into a note. Drag files from Explorer onto a note to attach them.</p>
     </div>
   </div>
@@ -209,6 +226,7 @@
     <ul>
       <li>Let go in an <b>empty place</b>: it stays there. Gaps are kept, and the other icons keep their places.</li>
       <li>Let go on a <b>folder</b>: it goes inside. Pause over a folder and it opens, so you can go deeper.</li>
+      <li>Pause over <b>Temp</b> and it opens too: let go on a folder inside it, or anywhere in its card to make the thing temporary.</li>
       <li>Let go on <b>another note</b>: a new folder is made, holding both.</li>
       <li>While you carry, a <b>strip across the top</b> offers ★ Favourite, Temp, Archive, Bin and Share (Send, for a file). Let go on one: done, with no menu.</li>
       <li>Carry an icon onto the <b>dock</b> to dock it.</li>
@@ -249,6 +267,9 @@
       <figcaption>Pinch for every page at once; carry a page to swap it; double tap to go home to the main page.</figcaption>
     </figure>
 
+    <h3 id="several-phone">On the phone: several at once</h3>
+    <p>Hold a note or a file, then <b>Choose several…</b>: the place's notes and files come as a list to tick, with <b>Copy</b>. <span class="hid">Hidden</span> They go on the phone's clipboard, so any app can paste them (a note as its Markdown file). In Mininotes, <b>Paste</b> in the <b>+</b> of Home, a folder or Temp keeps them there: a note as a note of its own, with its words and its files.</p>
+
     <h3 id="pc-keyboard">On the PC: several at once, and the keyboard</h3>
     <ul>
       <li><b>Choose several:</b> <kbd>Ctrl</kbd>+click or <kbd>Shift</kbd>+click. The menu then acts on all of them (Save, Copy, Send, Move to bin); <kbd>Esc</kbd> lets go. <span class="hid">Hidden</span></li>
@@ -279,7 +300,7 @@
       <p class="on"><span class="dev">Phone</span> The search bar above the dock opens a box that also offers your Favourites and Recent. <b>Tree</b> (menu, Find) shows everything at once, in a box.</p>
       <p class="on"><span class="dev">PC</span> <kbd>Ctrl</kbd>+<kbd>F</kbd> on Home, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> anywhere. <b>Tree</b> opens as a side panel (<kbd>Ctrl</kbd>+<kbd>B</kbd> outside a page), with a divider you can drag or fold.</p>
     </div>
-    <p>Search finds notes, folders and files by their words; in Chinese, Japanese or Korean one character is enough. <b>Show on Home</b> (in Settings, or Home's menu) chooses which places Home shows: Dock, Search, Recent, Temp, Shared with me, Archive, Bin and README. A place that is off is still in the menu under <b>Places</b>, and <b>Hide from Home</b> is in each place's menu.</p>
+    <p>Search finds notes, folders and files by their words; in Chinese, Japanese or Korean one character is enough. It also lists the sections of Settings that answer, as "Settings › Sharing". <b>Show on Home</b> (in Settings, or Home's menu) chooses which places Home shows: Dock, Search, Recent, Temp, Shared with me, Archive, Bin and README. A place that is off is still in the menu under <b>Places</b>, and <b>Hide from Home</b> is in each place's menu.</p>
 
     <h3 id="photos">The Photos album</h3>
     <p>A <b>Photos</b> folder is on Home from the start, and any folder can be shown this way: <b>Show as an album</b> in its menu. Tap a square to see the photo large. The album's <b>+</b> offers <b>Add photos…</b> and <b>Take a photo…</b>.</p>
@@ -287,6 +308,7 @@
       <p class="on"><span class="dev">Phone</span> Swipe for the next or previous photo. <span class="hid">Hidden</span></p>
       <p class="on"><span class="dev">PC</span> <kbd>←</kbd> <kbd>→</kbd>, <kbd>Home</kbd>, <kbd>End</kbd>, and <kbd>Esc</kbd> to close.</p>
     </div>
+    <p>A picture kept in any folder, on Home or in Temp opens the same way, with the other pictures of that place either side: swipe on the phone; the arrow keys, the two arrows or the wheel on the PC.</p>
 
     <h3 id="temp">Temp</h3>
     <p>Temp is for things you need only for a while, and for passing things between your own devices and the people you choose. What is in Temp goes to them, and is gone everywhere, at the same moment, when its time is up.</p>
@@ -306,7 +328,8 @@
     <h3 id="archive-bin">Archive and bin</h3>
     <ul>
       <li><b>Archive</b> puts a thing out of sight; <b>Move to bin…</b> deletes it. Or drop it on their icons.</li>
-      <li>Inside both: <b>Put back</b> puts it back where it was. In the bin: <b>Delete for good</b> and <b>Empty the bin…</b>.</li>
+      <li>Inside both: <b>Put back</b> puts it back where it was, and a small window says where, with the thing's name as a link that opens it. In the bin: <b>Delete for good</b> and <b>Empty the bin…</b>.</li>
+      <li><b>Carry a thing out of the bin</b> (hold then move on the phone, drag on the PC): the bin's card steps aside, and the thing is put back where you let go, on Home, in a folder, or a file on a note. <span class="hid">Hidden</span></li>
       <li>A file taken out of a note with its × goes to the bin at once, and leaves the note on every device. <b>Put back</b> brings it back everywhere.</li>
     </ul>
   </div>
@@ -408,7 +431,7 @@
 
     <h3 id="accept">When someone shares with you</h3>
     <ul>
-      <li>A notification says <b>Shared with you</b> (phone), or the bar and the tray icon say it (PC). It waits in <b>Shared with me</b>.</li>
+      <li>A notification says <b>Shared with you</b> (phone), or the bar and the tray icon say it (PC). It waits in <b>Shared with me</b>, or in the place you choose in <b>Settings</b>, <b>Sharing</b>. A file sent from one of your own devices arrives there too.</li>
       <li>Tap it for <b>Accept</b>, <b>Refuse</b> (quietly, or with a word back), <b>See sender</b> or <b>Block sender</b>. Blocked senders are listed in People and devices.</li>
       <li><b>Accept everything without asking</b>: a switch on a person's page, also offered once after you accept one of theirs by hand. <span class="hid">Hidden</span></li>
       <li>A new file you have not opened yet: a tap shows its card with <b>Keep it here</b>, <b>Move to…</b>, <b>Move to bin</b> and <b>Open</b>.</li>
@@ -416,6 +439,7 @@
 
     <h3 id="rounds">The rounds</h3>
     <p>The rounds beside a note's title are the people and devices who have it, with their picture or initial: three on the phone and four on the PC, then <b>+N</b>, which lists everyone.</p>
+    <p>When a note is opened they are folded into one round holding their count; a tap or a click unfolds them. The line that says where the note lives ends with the note's own name, such as Home › Kitchen › Soup.</p>
     <div class="how">
       <p class="on"><span class="dev">Phone</span> Tap a round: the picture big, and <b>Ana's page…</b>, <b>Chat on Parlons!</b>, <b>Writing colour…</b>, <b>Sharing…</b>.</p>
       <p class="on"><span class="dev">PC</span> The same on a click. Rest the pointer on a round: who it is, what they may do, where they stand with the writing, and how many files are still going to them. <span class="hid">Hidden</span></p>
@@ -507,6 +531,7 @@
       <p class="on"><span class="dev">Phone</span> The paperclip (or the + note tools on a short screen): <b>Show files</b>, <b>Attach a file…</b>, <b>Take a photo…</b>, <b>Record audio</b>.</p>
       <p class="on"><span class="dev">PC</span> The paperclip menu: <b>Attach a file</b>, <b>Take a photo</b>, <b>Record audio</b>, then the note's files with boxes to tick, <b>Select all</b>, and for those ticked <b>Save on my computer…</b>, <b>Stamp on Minima…</b> or <b>Move to bin</b>.</p>
     </div>
+    <p><b>Attach a file…</b> on a note, and <b>Add a file…</b> on a folder, open one box: a search bar over the files already kept in Mininotes (type a name; the file found is copied here), <b>From the clipboard</b> (a copied file, a picture, or text, which is attached as a text file), and <b>From this phone…</b> or <b>From this PC…</b> for the system's own picker.</p>
     <ul>
       <li><b>Take a photo</b> on the PC opens Windows' own Camera. Photos it saves in the next minutes come straight into the note. <span class="hid">Hidden</span></li>
       <li><b>Record audio:</b> up to about 45 minutes on the phone and about 17 on the PC, 16 MB at most. Leaving the note keeps recording.</li>
@@ -671,6 +696,7 @@
       <li><b>Open or make one.</b> <span class="hid">Hidden</span> In any note, type the word private, then two slashes and a colon, then your password, all together with no spaces, and press Enter. The code leaves the note the moment the colon is typed, and a password box opens.</li>
       <li><b>A new password</b>, typed twice, makes a new, empty space. Every password is its own separate space, and nothing anywhere records how many you have. Write each password down: nobody can recover a forgotten one, not even with the 12 recovery words.</li>
       <li><b>Inside:</b> its own colour and a lock beside <b>Private</b>, so you always know where you are. The <b>+</b> makes notes, folders and files. The eye by the password shows it while you hold it. Back closes the space.</li>
+      <li><b>A private note's title</b> is its own. On the phone, tap the title at the top of the note, or choose <b>Rename…</b>; on the PC, type in the title field or choose <b>Rename…</b>.</li>
       <li><b>Delete this private space</b> is in its menu.</li>
       <li>A space holds about 64 MB, stays on this device only, and closes after five minutes without use.</li>
     </ul>
@@ -711,10 +737,11 @@
       <p class="on"><span class="dev">Phone</span> The menu ⋮, <b>Settings</b>.</p>
       <p class="on"><span class="dev">PC</span> <b>≡ Menu</b>, the Mininotes part, <b>Settings…</b>. Text size and descriptions are in My profile; <b>Direct connections</b> (the firewall) is on the PC only.</p>
     </div>
-    <p>The phone's sections: <b>Language</b>, <b>Security</b>, <b>Sync</b>, <b>What the marks mean</b>, <b>View</b>, <b>Show on Home</b>, <b>Pictures and files</b>, <b>Writing colours</b>, <b>While the pad is closed</b>, <b>How notes travel</b> (Relays), <b>Updates</b> and <b>Backup</b>.</p>
+    <p><b>Find a setting</b>, the bar at the top of Settings: type a word and only the sections that say it stay, in your language and without minding capitals or accents.</p>
+    <p>The phone's sections: <b>Language</b>, <b>Security</b>, <b>Sync</b>, <b>Sharing</b>, <b>What the marks mean</b>, <b>View</b>, <b>Show on Home</b>, <b>Pictures and files</b>, <b>Writing colours</b>, <b>While the pad is closed</b>, <b>How notes travel</b> (Relays), <b>Updates</b> and <b>Backup</b>.</p>
     <ul>
       <li><b>Send changes:</b> <b>Right away</b>, after 3 s, 10 s, 30 s or 2 min, or <b>Off</b> (a note then goes when you tap its mark). <b>Sync automatically</b>.</li>
-      <li><b>Recent keeps</b>, <b>Shared with me goes to</b>, three Temp switches, <b>Text size of notes</b>, <b>Keyboard learns from my notes</b>.</li>
+      <li><b>Recent keeps</b>, <b>What is shared with you arrives in</b>, three Temp switches, <b>Text size of notes</b>, <b>Keyboard learns from my notes</b>.</li>
       <li><b>Listen while the pad is closed</b>, <b>Keep listening while the phone sleeps</b>, <b>Let it say when a note arrives</b>.</li>
       <li><b>Lock again when not used</b>, <b>Look for a newer version once a day</b>.</li>
       <li><b>Relays:</b> public relays on or off, your own relays (host and port, up to 8), and <b>The same on all my devices</b>. Anyone can <a href="https://github.com/mininotesorg/relay">run their own relay</a>.</li>
@@ -762,7 +789,7 @@
       <li id="hood-receipts"><h3>Receipts</h3><p>A thing counts as delivered only when the far device itself answers. Until then it is tried again after 1, 2, 4 and 8 minutes, then every quarter of an hour; devices that can be reached are checked every minute or two.</p></li>
       <li id="hood-carriers"><h3>Carriers</h3><p>When one of your devices is off, a third device of yours can hold a sealed copy for it, which it cannot read. The PC keeps what comes for your phones, and the phones collect it from there.</p></li>
       <li id="hood-merging"><h3>Merging</h3><p>Changes are counted, never timed, so a wrong clock changes nothing. Two people writing at once are merged line by line against the last text both had; where both changed the same lines, both are kept.</p></li>
-      <li id="hood-changes"><h3>Only changes travel</h3><p>Only the changed stretches of lines are sent, with a SHA-256 check. If anything does not match, the whole note is asked for again.</p></li>
+      <li id="hood-changes"><h3>Only changes travel</h3><p>Only the changed stretches of lines are sent, and inside a changed line only the part that changed, with a SHA-256 check. If anything does not match, the whole note is asked for again.</p></li>
       <li id="hood-versions"><h3>Versions</h3><p>A hundred versions are kept per note, and your own newest 30 always survive.</p></li>
       <li id="hood-invitations"><h3>Invitations</h3><p>Connecting and sharing are invitations, accepted or ignored. Codes are links that start with mininotes://pair/. A pasted code shows six digits to compare; a scanned one needs none. One person can have several devices, and your own devices introduce each other.</p></li>
       <li id="hood-temp"><h3>Temp's clock travels</h3><p>A thing's time in Temp travels with it, so every device deletes it at the same moment.</p></li>
@@ -797,6 +824,9 @@
       <tbody>
         <tr><th colspan="2" scope="rowgroup">Write</th></tr>
         <tr><td data-label="Phone">Tap any empty line below the last one: the cursor goes there.</td><td data-label="PC">Click any empty line below the last one.</td></tr>
+        <tr><td data-label="Phone">Hold empty paper: Paste, Write in a box, Paste in a box.</td><td data-label="PC">Right-click empty paper.</td></tr>
+        <tr><td data-label="Phone">A picture: Drag to move in its menu, or hold it then move. It stays where you let go.</td><td data-label="PC">Drag a picture in a box with the mouse.</td></tr>
+        <tr><td data-label="Phone">Enter after "1. " or "- " continues the list; Enter on an empty item ends it.</td><td data-label="PC">The same.</td></tr>
         <tr><td data-label="Phone">The keyboard comes only on a tap or double tap; hold a word to select it without it.</td><td data-label="PC" class="na">Not on the PC.</td></tr>
         <tr><td data-label="Phone">Hold the title: the note's menu.</td><td data-label="PC"><kbd>F2</kbd> on a note's icon renames it.</td></tr>
         <tr><td data-label="Phone">Hold a tab: rename or remove. Hold, then carry: move it.</td><td data-label="PC">Right-click a tab: rename or remove. Drag it: move it.</td></tr>
@@ -809,6 +839,8 @@
         <tr><td data-label="Phone">Hold empty Home: Home's menu.</td><td data-label="PC">Right-click empty Home.</td></tr>
         <tr><td data-label="Phone">Hold an icon, then move it: carry it. Strip at the top: Favourite, Temp, Archive, Bin, Share.</td><td data-label="PC">Drag it; the same strip.</td></tr>
         <tr><td data-label="Phone">Onto a note: a new folder with both. Pause over a folder: it opens. Pause on ‹ name: up one level. Out of an open folder: the card steps aside.</td><td data-label="PC">The same, dragging.</td></tr>
+        <tr><td data-label="Phone">Hold a thing in the bin, then carry it out: it is put back where you let go.</td><td data-label="PC">Drag it out of the bin.</td></tr>
+        <tr><td data-label="Phone">Hold a note or a file, Choose several…: tick, then Copy.</td><td data-label="PC"><kbd>Ctrl</kbd>+click, then Copy in the menu; <kbd>Ctrl</kbd>+<kbd>V</kbd> pastes.</td></tr>
         <tr><td data-label="Phone">Swipe: pages above, below, to the sides.</td><td data-label="PC">Wheel, <kbd>Shift</kbd>+wheel, drag empty space, <kbd>Page Up</kbd>/<kbd>Down</kbd>, <kbd>Ctrl</kbd>+<kbd>Page Up</kbd>/<kbd>Down</kbd>.</td></tr>
         <tr><td data-label="Phone">Carry an icon to an edge and hold: a new page.</td><td data-label="PC">Drag an icon to an edge and hold.</td></tr>
         <tr><td data-label="Phone">Double tap empty Home: the main page.</td><td data-label="PC">Double-click empty Home, or <kbd>Ctrl</kbd>+<kbd>Home</kbd>.</td></tr>
