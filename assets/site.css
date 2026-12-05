@@ -135,6 +135,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .hero .choices, .hero p.small { order: 2; }
   /* .grid.three too: it outranked .grid, so the three cards stayed side by side on a phone (the owner, 2026-11-07). */
   .grid, .grid.three { grid-template-columns: 1fr; }
+  /* On a phone the name and the menu take two lines: room above and under them (the owner, 2026-12-05: "the header is
+     to close from the upper edge, please lower it on mobile"). */
+  .bar .wrap { padding-top: 16px; padding-bottom: 12px; row-gap: 10px; }
   .bar nav { gap: 14px; }
   .qr { width: 180px; }
 }
